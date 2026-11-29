@@ -298,7 +298,7 @@ export default function Home() {
             <div aria-hidden="true" className="absolute size-[350px] rotate-[45deg] scale-y-[.73] rounded-full border border-[#1807271f] dark:border-white max-md:size-[270px]" />
 
 
-            <div data-aos="fade-up" className="relative card_animation  flex p-5 h-[200px] md:h-[265px] w-[290px] md:w-[390px] rotate-[-7deg] flex-col  rounded-2xl border border-gray-600 bg-[linear-gradient(140deg,#fffefaed,#f1edf5ef)]  text-[#7049c7] shadow-[0_30px_90px_#39275020,inset_0_1px_#ffffff] backdrop-blur-2xl">
+            <div data-aos="fade-up" className="relative card_animation  flex p-5 h-[200px] md:h-[265px] w-[290px] md:w-[390px] rotate-[-7deg] flex-col dark:bg-slate-800  rounded-2xl border border-gray-600 bg-gray-200  text-[#7049c7] dark:border-blue-600 shadow-[0_30px_90px_#39275020,inset_0_1px_#ffffff] backdrop-blur-2xl">
               <img src={currentProject.img} className='w-full h-full object-cover  rounded img_animation' alt="" />
             </div>
             <span className="absolute bottom-9 right-1 dark:text-white font-mono text-[13px] font-semibold text-[#28252c] max-md:bottom-2 max-md:right-2">{currentIndex+1} / {projects.length}</span>

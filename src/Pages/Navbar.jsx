@@ -60,7 +60,7 @@ export default function Navbar({ darkTheme, theme, lightTheme }) {
         ))}
 
         <a
-          href='./assets/Umair_Hassan_Resume.pdf'
+          href='Umair_Hassan_Resume.pdf'
           download="Umair_Hassan_Resume.pdf"
           className={` items-center gap-3 dark:bg-slate-800 dark:text-white  rounded-full border border-[#2b243512] bg-white/65 px-[13px] py-[9px] text-sm uppercase dark:border-blue-600  text-gray-700 shadow-[0_4px_15px_#31234308] duration-200 hover:bg-gray-100  ${open ? 'flex justify-center gap-5' : 'hidden '}`}
         >
@@ -74,7 +74,7 @@ export default function Navbar({ darkTheme, theme, lightTheme }) {
       </nav>
       <div className="flex items-center gap-4">
         <a
-          href='./assets/Umair_Hassan_Resume.pdf'
+          href='Umair_Hassan_Resume.pdf'
           download="Umair_Hassan_Resume.pdf"
           className="flex items-center gap-3 dark:bg-slate-800 dark:border-blue-600 hover:text-black dark:text-white rounded-full border border-[#2b243512] bg-white/65 px-[13px] py-[9px] text-sm uppercase  text-gray-700 shadow-[0_4px_15px_#31234308] duration-200 hover:bg-gray-100 max-md:hidden"
         >
