@@ -18,6 +18,7 @@ const projects = [
     codeUrl:'https://github.com/umairmairi891/Shoppping-Website',
     liveSite:'https://onlineshopping-website.netlify.app/'
   },
+  
   {
     number: '02',
     name: 'Travel_Agency_Website',
@@ -32,6 +33,18 @@ const projects = [
   },
   {
     number: '03',
+    name: 'DubaiZA Website',
+    type: 'React',
+    date:2026,
+    description: 'A modern, responsive online booking and  discovery platform built with React, Tailwind CSS, and React Redux. Features multi-page navigation, an interactive adventure search bar, and  immersive UI.',
+    tags: ['React','React Router', 'React Redux', 'Tailwind'],
+    visual: 'bg-[linear-gradient(140deg,#f6d8ce,#e8a78f)]',
+    img:'DubaiZA_Website.PNG',
+    codeUrl:'https://github.com/umairmairi891/DubaiZA_Website',
+    liveSite:'https://travelagencywebsitereact.netlify.app/'
+  },
+  {
+    number: '04',
     name: 'Aura Digital Agency',
     type: 'React',
     date:2026,
@@ -43,7 +56,7 @@ const projects = [
     liveSite:'https://aura-digital-agency-website.netlify.app/'
   },
   {
-    number: '04',
+    number: '05',
     name: 'Resturant Website',
     type: 'React',
     date:2026,
@@ -55,7 +68,7 @@ const projects = [
     liveSite:'https://resturant-website-fr.netlify.app/'
   },
   {
-    number: '05',
+    number: '06',
     name: 'Food Delivery Website',
     type: 'React',
     date:2026,
@@ -67,7 +80,7 @@ const projects = [
     liveSite:'https://food-delivery-website-fr.netlify.app/'
   },
   {
-    number: '06',
+    number: '07',
     name: 'Academic Learning Platform',
     type: 'Html, CSS , JavaScript',
     date:2026,
@@ -79,7 +92,7 @@ const projects = [
     liveSite:'https://academic-learning-website.netlify.app/'
   },
   {
-    number: '07',
+    number: '08',
     name: 'E Commerce Website',
     type: 'Html, CSS ',
     date:2026,
@@ -91,7 +104,7 @@ const projects = [
     liveSite:'https://e-commerce-landingpage-design.netlify.app/'
   },
   {
-    number: '08',
+    number: '09',
     name: 'Online Car Store',
     type: 'React',
     date:2026,
@@ -103,7 +116,7 @@ const projects = [
     liveSite:'https://onlinecarstore.netlify.app/'
   },
   {
-    number: '09',
+    number: '10',
     name: 'Online Travel Booking',
     type: 'React',
     date:2026,
@@ -115,7 +128,7 @@ const projects = [
     liveSite:'https://bookingwesite.netlify.app/'
   },
   {
-    number: '10',
+    number: '11',
     name: 'Nike Website',
     type: 'HTML, CSS',
     date:2026,

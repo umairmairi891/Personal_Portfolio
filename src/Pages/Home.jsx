@@ -377,7 +377,7 @@ export default function Home() {
                 </div>
                 <span>{item.duration}</span>
               </div>
-              <div className="rounded-xl border dark:bg-slate-800 border-[#25202c12] bg-white/65 p-6 shadow-[0_12px_35px_#34254708] max-md:p-5">
+              <div className="rounded-xl border border-[#25202c12] bg-white/65 dark:border-blue-600  dark:bg-slate-800 p-6 shadow-[0_12px_35px_#34254708] max-md:p-5">
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <span className="text-[15px] dark:text-gray-100 text-[#77737d]">{item.type}</span>
