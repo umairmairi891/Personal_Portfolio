@@ -41,7 +41,7 @@ const projects = [
     visual: 'bg-[linear-gradient(140deg,#f6d8ce,#e8a78f)]',
     img:'DubaiZA_Website.PNG',
     codeUrl:'https://github.com/umairmairi891/DubaiZA_Website',
-    liveSite:'https://travelagencywebsitereact.netlify.app/'
+    liveSite:'https://dubaiza.netlify.app/'
   },
   {
     number: '04',
