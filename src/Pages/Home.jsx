@@ -101,10 +101,10 @@ export default function Home() {
 
   const experience = [
     {
-      period: 'August 2026 — November 2026',
+      period: 'August 2026 — December 2026',
       title: 'Frontend developer',
       institute: 'Eziline Software House Rawalpindi',
-      duration: '4 Months',
+      duration: '5 Months',
       type: 'Frontend & web experiences',
       description: 'Built responsive interfaces, refined component systems, and worked closely with design and product teams.',
       highlights: ['Component architecture', 'Responsive UI', 'Context API'],
@@ -120,7 +120,7 @@ export default function Home() {
     },
   ]
   
-  const projects = [
+ const projects = [
   {
     number: '01',
     name: 'Shopping Website',
@@ -133,6 +133,7 @@ export default function Home() {
     codeUrl:'https://github.com/umairmairi891/Shoppping-Website',
     liveSite:'https://onlineshopping-website.netlify.app/'
   },
+  
   {
     number: '02',
     name: 'Travel_Agency_Website',
@@ -147,6 +148,18 @@ export default function Home() {
   },
   {
     number: '03',
+    name: 'DubaiZA Website',
+    type: 'React',
+    date:2026,
+    description: 'A modern, responsive online booking and  discovery platform built with React, Tailwind CSS, and React Redux. Features multi-page navigation, an interactive adventure search bar, and  immersive UI.',
+    tags: ['React','React Router', 'React Redux', 'Tailwind'],
+    visual: 'bg-[linear-gradient(140deg,#f6d8ce,#e8a78f)]',
+    img:'DubaiZA_Website.PNG',
+    codeUrl:'https://github.com/umairmairi891/DubaiZA_Website',
+    liveSite:'https://travelagencywebsitereact.netlify.app/'
+  },
+  {
+    number: '04',
     name: 'Aura Digital Agency',
     type: 'React',
     date:2026,
@@ -158,7 +171,7 @@ export default function Home() {
     liveSite:'https://aura-digital-agency-website.netlify.app/'
   },
   {
-    number: '04',
+    number: '05',
     name: 'Resturant Website',
     type: 'React',
     date:2026,
@@ -170,7 +183,7 @@ export default function Home() {
     liveSite:'https://resturant-website-fr.netlify.app/'
   },
   {
-    number: '05',
+    number: '06',
     name: 'Food Delivery Website',
     type: 'React',
     date:2026,
@@ -182,7 +195,7 @@ export default function Home() {
     liveSite:'https://food-delivery-website-fr.netlify.app/'
   },
   {
-    number: '06',
+    number: '07',
     name: 'Academic Learning Platform',
     type: 'Html, CSS , JavaScript',
     date:2026,
@@ -194,7 +207,7 @@ export default function Home() {
     liveSite:'https://academic-learning-website.netlify.app/'
   },
   {
-    number: '07',
+    number: '08',
     name: 'E Commerce Website',
     type: 'Html, CSS ',
     date:2026,
@@ -206,7 +219,7 @@ export default function Home() {
     liveSite:'https://e-commerce-landingpage-design.netlify.app/'
   },
   {
-    number: '08',
+    number: '09',
     name: 'Online Car Store',
     type: 'React',
     date:2026,
@@ -218,7 +231,7 @@ export default function Home() {
     liveSite:'https://onlinecarstore.netlify.app/'
   },
   {
-    number: '09',
+    number: '10',
     name: 'Online Travel Booking',
     type: 'React',
     date:2026,
@@ -230,7 +243,7 @@ export default function Home() {
     liveSite:'https://bookingwesite.netlify.app/'
   },
   {
-    number: '10',
+    number: '11',
     name: 'Nike Website',
     type: 'HTML, CSS',
     date:2026,

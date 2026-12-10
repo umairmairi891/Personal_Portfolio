@@ -7,10 +7,10 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 const experience = [
   {
-    period: 'August 2026 — November 2026',
+    period: 'August 2026 — December 2026',
     title: 'Frontend developer',
     institute: 'Eziline Software House Rawalpindi',
-    duration: '4 Months',
+    duration: '5 Months',
     type: 'Frontend & web experiences',
     description: 'Built responsive interfaces, refined component systems, and worked closely with design and product teams.',
     highlights: ['Component architecture', 'Responsive UI', 'Context API'],
